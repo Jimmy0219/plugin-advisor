@@ -28,6 +28,7 @@
 | Task Observer | 2026-11-13 | ❌ 尚無自訂 skill 可優化 | 不裝 |
 | Find Skills | 2026-11-13 | ❌ 會跳過審查直接安裝 | 不裝 |
 | context7 | — | CLAUDE.md 有提到但尚未安裝 | 待評估 |
+| Academic Humanizer（AIScientists-Dev） | 2026-11-30 | ❌ 針對英文與 NSF/NIH 格式，對中文計畫書幫助有限；國科會、學校重視 AI 使用揭露，「去 AI 痕跡」有學術倫理風險 | 不裝 |
 
 ## claude.ai 帳號 Skill（官方內建）
 
