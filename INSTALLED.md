@@ -8,6 +8,7 @@
 |---|---|---|---|---|
 | modern-web-guidance 0.0.194 | 插件（user scope，來自 claude-plugins-official） | 2026-11-13 | Google Chrome 官方的現代網頁最佳實踐與相容性指引；含 `modern-web-guidance`、`chrome-extensions` 兩個 skill，無 hooks／MCP，常駐約 476 token | `claude plugin uninstall modern-web-guidance@claude-plugins-official` |
 | ui-ux-pro-max 2.15.0 | 全域 skill（`~/.claude/skills/ui-ux-pro-max`，npx skills 安裝） | 2026-11-13 | UI 風格、配色、字型、UX 準則的本機搜尋資料庫；腳本只用 Python 標準函式庫、無網路呼叫，3.6MB | 刪除 `~/.claude/skills/ui-ux-pro-max` |
+| academic-slides（mare-cmd，commit `f8114ed`） | 全域 skill（`~/.claude/skills/academic-slides`，固定版本手動複製） | 2026-12-22 | 製作論文風格的學術簡報（PowerPoint 或網頁）；純文件與範本、無 hooks／連網程式，620KB。本機自訂：新增 `references/zh-tw.md`（中文字型與用語規則），並在 SKILL.md 加上中文觸發詞與引用；更新時要保留 | 刪除 `~/.claude/skills/academic-slides` |
 
 - MCP 伺服器（`~/.claude.json`、`claude_desktop_config.json`）：**無**
 - 註：`~/.local/bin/claude` 是 2.1.150，比桌面版內建的 2.1.330 舊很多（終端機版需要時可更新）
@@ -32,7 +33,7 @@
 | Token Monitor（Javis603） | 2026-12-22 | ⚠️ 有 brew、已簽章公證；但為常駐 Electron，macOS 高耗能 issue #637、#856 未關閉；看額度可用桌面版內建用量卡 | 暫不裝 |
 | PowerTop（kDolphin） | 2026-12-22 | ❌ 程式乾淨，但未簽章，且已安裝的 Stats 3.1.5 有電池與感測器模組（目前關閉） | 不裝，改開 Stats 模組 |
 | 簡報設計提示詞（Threads） | 2026-12-22 | ✅ 純文字、免安裝；建議改寫成繁中並補上學術報告需求 | 待決定是否存檔 |
-| academic-slides（mare-cmd） | 2026-12-22 | ⚠️ 成品最像真人做的學術簡報；但 12-16 才建立、0 星，官方示範只有英日文 | 待決定 |
+| academic-slides（mare-cmd） | 2026-12-22 | ⚠️→✅ 成品最像真人做的學術簡報，中文試做一頁可用；專案很新、0 星，因此固定版本 | 已安裝 |
 | academic-pptx-skill（Gabberflast） | 2026-12-22 | ⚠️ 1.9k 星、純文字規則、MIT；規則適合學術報告，但沒有附簡報成品，相依套件用 pip | 待決定 |
 | guizang-ppt-skill（op7418） | 2026-12-22 | ❌ 雜誌風格，不適合學術報告 | 不裝 |
 
