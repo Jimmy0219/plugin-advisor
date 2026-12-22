@@ -32,6 +32,9 @@
 | Token Monitor（Javis603） | 2026-12-22 | ⚠️ 有 brew、已簽章公證；但為常駐 Electron，macOS 高耗能 issue #637、#856 未關閉；看額度可用桌面版內建用量卡 | 暫不裝 |
 | PowerTop（kDolphin） | 2026-12-22 | ❌ 程式乾淨，但未簽章，且已安裝的 Stats 3.1.5 有電池與感測器模組（目前關閉） | 不裝，改開 Stats 模組 |
 | 簡報設計提示詞（Threads） | 2026-12-22 | ✅ 純文字、免安裝；建議改寫成繁中並補上學術報告需求 | 待決定是否存檔 |
+| academic-slides（mare-cmd） | 2026-12-22 | ⚠️ 成品最像真人做的學術簡報；但 12-16 才建立、0 星，官方示範只有英日文 | 待決定 |
+| academic-pptx-skill（Gabberflast） | 2026-12-22 | ⚠️ 1.9k 星、純文字規則、MIT；規則適合學術報告，但沒有附簡報成品，相依套件用 pip | 待決定 |
+| guizang-ppt-skill（op7418） | 2026-12-22 | ❌ 雜誌風格，不適合學術報告 | 不裝 |
 
 ## claude.ai 帳號 Skill（官方內建）
 
