@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | modern-web-guidance 0.0.194 | 插件（user scope，來自 claude-plugins-official） | 2026-11-13 | Google Chrome 官方的現代網頁最佳實踐與相容性指引；含 `modern-web-guidance`、`chrome-extensions` 兩個 skill，無 hooks／MCP，常駐約 476 token | `claude plugin uninstall modern-web-guidance@claude-plugins-official` |
 | ui-ux-pro-max 2.15.0 | 全域 skill（`~/.claude/skills/ui-ux-pro-max`，npx skills 安裝） | 2026-11-13 | UI 風格、配色、字型、UX 準則的本機搜尋資料庫；腳本只用 Python 標準函式庫、無網路呼叫，3.6MB | 刪除 `~/.claude/skills/ui-ux-pro-max` |
-| academic-slides（mare-cmd，commit `f8114ed`） | 全域 skill（`~/.claude/skills/academic-slides`，固定版本手動複製） | 2026-12-22 | 製作論文風格的學術簡報（PowerPoint 或網頁）；純文件與範本、無 hooks／連網程式，620KB。本機自訂：新增 `references/zh-tw.md`（中文字型、用語與排版規則）、`references/zh-tw-storyline.md`（脈絡編排）和 `references/zh-tw-taste.md`（個人簡報審美），並在 SKILL.md 加上中文觸發詞與引用；更新時要保留 | 刪除 `~/.claude/skills/academic-slides` |
+| academic-slides（mare-cmd，commit `f8114ed`） | 全域 skill（`~/.claude/skills/academic-slides`，固定版本手動複製） | 2026-12-22 | 製作論文風格的學術簡報（PowerPoint 或網頁）；純文件與範本、無 hooks／連網程式，620KB。本機自訂：新增 `references/zh-tw.md`（中文字型、用語與排版規則）、`references/zh-tw-storyline.md`（脈絡編排）和 `references/zh-tw-taste.md`（個人簡報審美）、`references/zh-tw-techniques.md`（專業設計手法），並在 SKILL.md 加上中文觸發詞與引用；更新時要保留 | 刪除 `~/.claude/skills/academic-slides` |
 
 - MCP 伺服器（`~/.claude.json`、`claude_desktop_config.json`）：**無**
 - 註：`~/.local/bin/claude` 是 2.1.150，比桌面版內建的 2.1.330 舊很多（終端機版需要時可更新）
